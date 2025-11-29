@@ -1,0 +1,10 @@
+INSERT INTO LigCdes(nocde, refart, qtecde) VALUES (21, 'A001', 3);
+INSERT INTO LigCdes(nocde, refart, qtecde) VALUES (21, 'A002', 2);
+INSERT INTO LigCdes(nocde, refart, qtecde) VALUES (22, 'A003', 1);
+INSERT INTO LigCdes(nocde, refart, qtecde) VALUES (22, 'A004', 4);
+INSERT INTO LigCdes(nocde, refart, qtecde) VALUES (23, 'A001', 2);
+INSERT INTO LigCdes(nocde, refart, qtecde) VALUES (23, 'A005', 3);
+INSERT INTO LigCdes(nocde, refart, qtecde) VALUES (24, 'A002', 5);
+INSERT INTO LigCdes(nocde, refart, qtecde) VALUES (24, 'A003', 2);
+INSERT INTO LigCdes(nocde, refart, qtecde) VALUES (25, 'A004', 1);
+INSERT INTO LigCdes(nocde, refart, qtecde) VALUES (25, 'A005', 4);
